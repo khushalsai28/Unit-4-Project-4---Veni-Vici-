@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veni Vici Discover</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Project 4 • Veni Vici</p>
+          <h1>Discover new worlds one photo at a time.</h1>
+          <p class="hero-copy">
+            Click a value to add it to your ban list and keep exploring photos that match your taste.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button id="discover-btn" class="primary-btn">Discover</button>
+          <button id="clear-btn" class="secondary-btn">Clear bans</button>
+        </div>
+      </header>
+
+      <section class="content-grid">
+        <article class="card current-card">
+          <div id="status" class="status">Tap Discover to start exploring.</div>
+          <div id="photo-container" class="photo-container"></div>
+        </article>
+
+        <aside class="sidebar">
+          <section class="card">
+            <h2>Ban list</h2>
+            <p class="card-copy">Click any attribute value to toggle it.</p>
+            <ul id="ban-list" class="chip-list"></ul>
+          </section>
+
+          <section class="card">
+            <h2>Recent discoveries</h2>
+            <ul id="history-list" class="history-list"></ul>
+          </section>
+        </aside>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
